@@ -96,7 +96,7 @@ source=(${patches[@]})
 sha256sums=('faba5e9fd9694a82c8a461331cebf88bf3f3805aaacb6c1a7faeaaf59285c182'
             '48fbfe738918479018cfa2951f81d9a69a465d21751dd093e0da2684b6decf93'
             'fcacc834fb689c671befcb5e333fe02eb2408338c6552d59b6f202884e3b57fd'
-            'aa23bd98aec99fc5b42a305c73503d4e6bbf71617cf2ea3753fb52643cb4b5f0'
+            'afa7d8b0ed1f63e4caf12ff3cee6ffeca8e673718c2fa73ba4075030eb691295'
             'b4eaa609c270d336c73d3fac1a412c15e8f6c3d2ce2413d33f361b9af6f9dbb6'
 )
 # - Don't create a separate debug package
